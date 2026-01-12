@@ -27,7 +27,7 @@
   1. Open a web browser  
   2. Navigate to https://www.mozilla.org/en-US/  
 - **Expected Result:** The homepage loads without errors and main content is visible  
-- **Actual Result:** TBD  
+- **Actual Result:** Pass – Homepage loaded successfully with no errors and main content displayed correctly
 - **Priority:** High  
 
 ---
@@ -40,7 +40,7 @@
   1. Observe the top navigation bar  
   2. Verify navigation items are visible and readable  
 - **Expected Result:** Navbar is displayed correctly and navigation items are clickable  
-- **Actual Result:** TBD  
+- **Actual Result:** Pass – Navigation bar is visible, readable, and navigation links work as expected 
 - **Priority:** High  
 
 ---
@@ -53,7 +53,7 @@
   1. Locate a “Download Firefox” or Firefox CTA button  
   2. Click the button  
 - **Expected Result:** User is redirected to a Firefox download or information page  
-- **Actual Result:** TBD  
+- **Actual Result:** Pass – Firefox CTA redirected to the correct download page successfully 
 - **Priority:** High  
 
 ---
@@ -67,7 +67,7 @@
   2. Verify footer sections are visible  
   3. Click at least two footer links (e.g., Privacy, Cookies, Help)  
 - **Expected Result:** Footer displays correctly and links navigate to the correct pages  
-- **Actual Result:** TBD  
+- **Actual Result:** Pass – Footer is visible and footer links navigate to the correct pages
 - **Priority:** Medium  
 
 ---
@@ -81,5 +81,5 @@
   2. Enter an invalid email (e.g., abc)  
   3. Submit the form  
 - **Expected Result:** A validation error message is displayed and form submission is blocked  
-- **Actual Result:** TBD  
+- **Actual Result:** Pass – Validation message displayed for invalid email input and form submission was blocked 
 - **Priority:** High  
